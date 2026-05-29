@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %} &bull; Tor Snowflake Proxy{% endblock title %}
+
+{% block logo %}<img src="/static/img/snowflake.png" alt="snowflake" class="avatar">{% endblock %}
+
+{% block nav %}{% endblock %}
+
+{% block content %}
+  <div class="card w-75 mx-auto">
+    <div class="card-header">
+      <span>about</span>
+    </div>
+    <div class="card-body">
+      <p>
+        <a href="https://www.torproject.org/" target="_blank">Tor</a> is an open network
+        that helps you defend against traffic analysis, a form of network surveillance that threatens personal freedom and privacy.
+      </p>
+      <p>
+        <a hred="https://snowflake.torproject.org/" target="_blank">Snowflake</a> allows you to connect to the Tor network in
+        places where Tor is blocked by routing your connection through volunteer proxies located in uncensored countries.
+      </p>
+      <p>
+        Similar to VPNs, which help users bypass Internet censorship, Snowflake disguises your Internet activity
+        as though you’re making a video or voice call, making you less detectable to Internet censors.
+      </p>
+      <p>
+        We run our own Snowflake, in order to contribute to the proxies network used by the Tor Browser.
+        To help us keep running it, you can <a href="https://opencollective.com/libreops/" target="_blank">donate</a>.
+      </p>
+    </div>
+  </div>
+
+  <div class="card my-4 w-75 mx-auto">
+    <div class="card-header">
+      how to use it
+    </div>
+    <div class="card-body">
+      <p>
+        On your Tor Browser open <b>Settings</b> and then in the <b>Connection</b> tab.
+        Click on the "<b>Select a built-in bridge...</b>" button and choose <b>Snowflake</b>.
+      </p>
+      <p>
+        <a href="/static/img/tor-browser-snowflake.jpg" target="_blank">
+          <img src="/static/img/tor-browser-snowflake.jpg" alt="Tor Browser Snowflake settings" class="img-fluid">
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <div class="card my-4 w-75 mx-auto">
+    <div class="card-header">
+      resources
+    </div>
+    <div class="card-body">
+      <ul>
+        <li><a href="https://gitlab.com/libreops/snowflake" target="_blank">Ansible scripts</a></li>
+      </ul>
+    </div>
+  </div>
+{% endblock %}
+
+{% block footer_class %}w-75 mx-auto{% endblock %}
+
+{% block footer_logo %}
+  <a href="https://libreops.cc"><img src="/static/img/{{ logo }}" alt="{{ sitename }}" class="footer-avatar"></a>
+{% endblock footer_logo %}
