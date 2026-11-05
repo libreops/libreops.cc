@@ -257,3 +257,50 @@ footer {
 .footer-avatar {
   max-width: 80px;
 }
+
+table.budget {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    text-align: left;
+    padding: 20px 12px 12px;
+    border-bottom: 1px solid #dce3ed;
+  }
+
+  td {
+    padding: 12px;
+    border-bottom: 1px solid #dce3ed;
+  }
+
+  td:last-child {
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .subtotal td {
+    font-weight: bold;
+    border-bottom: none;
+    padding-top: 10px;
+    padding-bottom: 24px;
+  }
+
+  tfoot {
+    background: #f0f4f9;
+    font-weight: 500;
+  }
+
+  tfoot td {
+    border: none;
+    padding: 14px 12px;
+  }
+
+  tfoot tr:first-child td {
+    padding-top: 24px;
+  }
+
+  tfoot tr:last-child td {
+    padding-bottom: 24px;
+    font-weight: bold;
+  }
+}
